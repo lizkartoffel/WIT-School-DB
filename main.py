@@ -118,6 +118,7 @@ def updateSubject(id, updates: dict):
 
         if not obj:
             print("subject not found to update..")
+            return
         for key, value in updates.items(): 
             setattr(obj, key, value)
 
